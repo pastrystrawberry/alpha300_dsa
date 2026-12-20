@@ -1,17 +1,13 @@
 class Solution:
     def rearrangeArray(self, nums: list[int]) -> list[int]:
-        np=[]
-        nn=[]
-        op=[]
+        op=[0]*len(nums)
+        pos=0
+        neg=1
         for num in nums:
             if num>=0:
-                np.append(num)
+                op[pos]=num
+                pos+=2
             else:
-                nn.append(num)
-        for i in range(len(nums)//2):
-            if np:
-                op.append(np[i])
-            if nn:
-                op.append(nn[i])
-            
+                op[neg]=num
+                neg+=2
         return op

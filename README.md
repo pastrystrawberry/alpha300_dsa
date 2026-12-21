@@ -3,64 +3,67 @@
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## Array
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0048-rotate-image](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0048-rotate-image/) | Medium |
 | [0054-spiral-matrix](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0054-spiral-matrix/) | Medium |
+| [0073-set-matrix-zeroes](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0169-majority-element](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0169-majority-element/) | Easy |
 | [0268-missing-number](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0283-move-zeroes/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 ## Two Pointers
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0283-move-zeroes](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0283-move-zeroes/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 ## Hash Table
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0073-set-matrix-zeroes](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0169-majority-element](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0169-majority-element/) | Easy |
 | [0268-missing-number](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0268-missing-number/) | Easy |
 ## Divide and Conquer
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0169-majority-element](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0169-majority-element/) | Easy |
 ## Sorting
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0169-majority-element](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0169-majority-element/) | Easy |
 | [0268-missing-number](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0268-missing-number/) | Easy |
 ## Counting
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0169-majority-element](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0169-majority-element/) | Easy |
 ## Boyer–Moore Majority Vote Algorithm
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0169-majority-element](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0169-majority-element/) | Easy |
 ## Math
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0048-rotate-image](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0048-rotate-image/) | Medium |
 | [0268-missing-number](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0268-missing-number/) | Easy |
 ## Binary Search
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0268-missing-number](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0268-missing-number/) | Easy |
 ## Bit Manipulation
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0268-missing-number](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0268-missing-number/) | Easy |
 ## Simulation
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0054-spiral-matrix](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0054-spiral-matrix/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 ## Matrix
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0048-rotate-image](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0048-rotate-image/) | Medium |
 | [0054-spiral-matrix](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0054-spiral-matrix/) | Medium |
+| [0073-set-matrix-zeroes](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0073-set-matrix-zeroes/) | Medium |
 <!---LeetCode Topics End-->

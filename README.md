@@ -15,6 +15,7 @@
 | [0054-spiral-matrix](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0054-spiral-matrix/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0075-sort-colors](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0075-sort-colors/) | Medium |
+| [0128-longest-consecutive-sequence](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0169-majority-element](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0169-majority-element/) | Easy |
 | [0268-missing-number](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0283-move-zeroes/) | Easy |
@@ -33,6 +34,7 @@
 | ------- | ------- |
 | [0001-two-sum](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0001-two-sum/) | Easy |
 | [0073-set-matrix-zeroes](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0073-set-matrix-zeroes/) | Medium |
+| [0128-longest-consecutive-sequence](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0169-majority-element](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0169-majority-element/) | Easy |
 | [0268-missing-number](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0268-missing-number/) | Easy |
 ## Divide and Conquer
@@ -95,4 +97,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0046-permutations](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0046-permutations/) | Medium |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0128-longest-consecutive-sequence/) | Medium |
 <!---LeetCode Topics End-->

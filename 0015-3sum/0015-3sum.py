@@ -8,8 +8,8 @@ class Solution(object):
         for i in range(len(nums)):
             seen=set()
             for j in range(i+1,len(nums)):
-                comp=-(nums[i]+nums[j])
-                if comp in seen:
-                    ans.add(tuple(sorted([nums[i],nums[j],comp])))
+                s=-(nums[i]+nums[j])
+                if s in seen:
+                    ans.add(tuple(sorted([nums[i],nums[j],s])))
                 seen.add(nums[j])
-        return [list(triple) for triple in ans]
+        return([list(t) for t in ans])

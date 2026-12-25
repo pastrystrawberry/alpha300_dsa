@@ -19,6 +19,7 @@
 | [0169-majority-element](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0169-majority-element/) | Easy |
 | [0268-missing-number](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0283-move-zeroes/) | Easy |
+| [0560-subarray-sum-equals-k](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -37,6 +38,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0169-majority-element](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0169-majority-element/) | Easy |
 | [0268-missing-number](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0268-missing-number/) | Easy |
+| [0560-subarray-sum-equals-k](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0560-subarray-sum-equals-k/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -101,4 +103,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0128-longest-consecutive-sequence/) | Medium |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0560-subarray-sum-equals-k/) | Medium |
 <!---LeetCode Topics End-->

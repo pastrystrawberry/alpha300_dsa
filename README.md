@@ -8,6 +8,7 @@
 | [0001-two-sum](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0001-two-sum/) | Easy |
 | [0015-3sum](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0015-3sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0031-next-permutation](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0031-next-permutation/) | Medium |
 | [0046-permutations](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0046-permutations/) | Medium |
 | [0048-rotate-image](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0048-rotate-image/) | Medium |
 | [0053-maximum-subarray](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0053-maximum-subarray/) | Medium |
@@ -23,6 +24,7 @@
 | ------- | ------- |
 | [0015-3sum](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0015-3sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0031-next-permutation](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0031-next-permutation/) | Medium |
 | [0075-sort-colors](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0075-sort-colors/) | Medium |
 | [0283-move-zeroes](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0283-move-zeroes/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |

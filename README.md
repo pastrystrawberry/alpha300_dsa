@@ -5,6 +5,7 @@
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0001-two-sum/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0046-permutations](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0046-permutations/) | Medium |
 | [0048-rotate-image](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0048-rotate-image/) | Medium |
@@ -26,6 +27,7 @@
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0001-two-sum/) | Easy |
 | [0073-set-matrix-zeroes](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0169-majority-element](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0169-majority-element/) | Easy |
 | [0268-missing-number](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0268-missing-number/) | Easy |

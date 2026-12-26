@@ -117,6 +117,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0844-backspace-string-compare](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0844-backspace-string-compare/) | Easy |
+| [1003-check-if-word-is-valid-after-substitutions](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1003-check-if-word-is-valid-after-substitutions/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1209-remove-all-adjacent-duplicates-in-string-ii/) | Medium |
 | [1544-make-the-string-great](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1544-make-the-string-great/) | Easy |
@@ -128,6 +129,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0844-backspace-string-compare](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0844-backspace-string-compare/) | Easy |
+| [1003-check-if-word-is-valid-after-substitutions](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1003-check-if-word-is-valid-after-substitutions/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1209-remove-all-adjacent-duplicates-in-string-ii/) | Medium |
 | [1544-make-the-string-great](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1544-make-the-string-great/) | Easy |

@@ -111,8 +111,10 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
+| [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1209-remove-all-adjacent-duplicates-in-string-ii/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
+| [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1209-remove-all-adjacent-duplicates-in-string-ii/) | Medium |
 <!---LeetCode Topics End-->

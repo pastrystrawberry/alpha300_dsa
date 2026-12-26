@@ -29,6 +29,7 @@
 | [0031-next-permutation](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0031-next-permutation/) | Medium |
 | [0075-sort-colors](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0075-sort-colors/) | Medium |
 | [0283-move-zeroes](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0283-move-zeroes/) | Easy |
+| [0844-backspace-string-compare](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0844-backspace-string-compare/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -76,6 +77,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0054-spiral-matrix/) | Medium |
+| [0844-backspace-string-compare](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0844-backspace-string-compare/) | Easy |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1910-remove-all-occurrences-of-a-substring/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/2390-removing-stars-from-a-string/) | Medium |
@@ -112,6 +114,7 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0844-backspace-string-compare](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0844-backspace-string-compare/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1209-remove-all-adjacent-duplicates-in-string-ii/) | Medium |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1910-remove-all-occurrences-of-a-substring/) | Medium |
@@ -119,6 +122,7 @@
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0844-backspace-string-compare](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0844-backspace-string-compare/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1209-remove-all-adjacent-duplicates-in-string-ii/) | Medium |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1910-remove-all-occurrences-of-a-substring/) | Medium |

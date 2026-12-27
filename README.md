@@ -120,6 +120,7 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0071-simplify-path](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0071-simplify-path/) | Medium |
 | [0227-basic-calculator-ii](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0227-basic-calculator-ii/) | Medium |
 | [0844-backspace-string-compare](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0844-backspace-string-compare/) | Easy |
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1003-check-if-word-is-valid-after-substitutions/) | Medium |
@@ -135,6 +136,7 @@
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0071-simplify-path](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0071-simplify-path/) | Medium |
 | [0150-evaluate-reverse-polish-notation](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0227-basic-calculator-ii](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0227-basic-calculator-ii/) | Medium |
 | [0844-backspace-string-compare](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0844-backspace-string-compare/) | Easy |

@@ -16,6 +16,7 @@
 | [0073-set-matrix-zeroes](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0075-sort-colors](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0075-sort-colors/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0128-longest-consecutive-sequence/) | Medium |
+| [0150-evaluate-reverse-polish-notation](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0169-majority-element](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0169-majority-element/) | Easy |
 | [0268-missing-number](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0283-move-zeroes/) | Easy |
@@ -65,6 +66,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0048-rotate-image](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0048-rotate-image/) | Medium |
+| [0150-evaluate-reverse-polish-notation](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0268-missing-number](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0268-missing-number/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -131,6 +133,7 @@
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0844-backspace-string-compare](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0844-backspace-string-compare/) | Easy |
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1003-check-if-word-is-valid-after-substitutions/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |

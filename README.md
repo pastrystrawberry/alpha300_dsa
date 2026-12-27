@@ -83,6 +83,7 @@
 | [2149-rearrange-array-elements-by-sign](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2810-faulty-keyboard](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/2810-faulty-keyboard/) | Easy |
+| [3174-clear-digits](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/3174-clear-digits/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -126,6 +127,7 @@
 | [2000-reverse-prefix-of-word](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2810-faulty-keyboard](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/2810-faulty-keyboard/) | Easy |
+| [3174-clear-digits](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/3174-clear-digits/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -138,6 +140,7 @@
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1910-remove-all-occurrences-of-a-substring/) | Medium |
 | [2000-reverse-prefix-of-word](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/2390-removing-stars-from-a-string/) | Medium |
+| [3174-clear-digits](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/3174-clear-digits/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |

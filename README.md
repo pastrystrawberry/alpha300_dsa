@@ -129,6 +129,7 @@
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1209-remove-all-adjacent-duplicates-in-string-ii/) | Medium |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1249-minimum-remove-to-make-valid-parentheses/) | Medium |
+| [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1544-make-the-string-great](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1544-make-the-string-great/) | Easy |
 | [1717-maximum-score-from-removing-substrings](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1717-maximum-score-from-removing-substrings/) | Medium |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1910-remove-all-occurrences-of-a-substring/) | Medium |
@@ -148,6 +149,7 @@
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1209-remove-all-adjacent-duplicates-in-string-ii/) | Medium |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1249-minimum-remove-to-make-valid-parentheses/) | Medium |
 | [1441-build-an-array-with-stack-operations](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
+| [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1544-make-the-string-great](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1544-make-the-string-great/) | Easy |
 | [1717-maximum-score-from-removing-substrings](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1717-maximum-score-from-removing-substrings/) | Medium |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1910-remove-all-occurrences-of-a-substring/) | Medium |
@@ -157,5 +159,10 @@
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1717-maximum-score-from-removing-substrings](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1717-maximum-score-from-removing-substrings/) | Medium |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 <!---LeetCode Topics End-->

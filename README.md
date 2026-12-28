@@ -21,6 +21,7 @@
 | [0268-missing-number](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0283-move-zeroes/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [1441-build-an-array-with-stack-operations](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -82,6 +83,7 @@
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0054-spiral-matrix/) | Medium |
 | [0844-backspace-string-compare](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/0844-backspace-string-compare/) | Easy |
+| [1441-build-an-array-with-stack-operations](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1910-remove-all-occurrences-of-a-substring/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/2390-removing-stars-from-a-string/) | Medium |
@@ -143,6 +145,7 @@
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1003-check-if-word-is-valid-after-substitutions/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1209-remove-all-adjacent-duplicates-in-string-ii/) | Medium |
+| [1441-build-an-array-with-stack-operations](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [1544-make-the-string-great](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1544-make-the-string-great/) | Easy |
 | [1717-maximum-score-from-removing-substrings](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1717-maximum-score-from-removing-substrings/) | Medium |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/pastrystrawberry/alpha300_dsa/tree/main/1910-remove-all-occurrences-of-a-substring/) | Medium |
